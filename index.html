@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>OTY MKUU | New Year 2027</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<canvas id="fireworks"></canvas>
+
+<main class="container">
+
+  <header class="header">
+    <div class="brand" id="personalBrand">OTY MKUU <span>2027</span></div>
+    <p id="senderMessage" class="sender-message">
+      A special New Year surprise is waiting for you!
+    </p>
+  </header>
+
+  <section class="hero">
+    <p class="eyebrow">A NEW BEGINNING AWAITS</p>
+    <h1>HAPPY NEW<br><span>YEAR 2027</span></h1>
+    <p class="intro">
+      Something special is waiting. The countdown has begun!
+    </p>
+  </section>
+
+  <section class="countdown-section">
+    <p class="countdown-label">THE BIG MOMENT ARRIVES IN</p>
+
+    <div class="countdown">
+      <div class="time-box">
+        <strong id="days">00</strong>
+        <span>DAYS</span>
+      </div>
+      <div class="time-box">
+        <strong id="hours">00</strong>
+        <span>HOURS</span>
+      </div>
+      <div class="time-box">
+        <strong id="minutes">00</strong>
+        <span>MINUTES</span>
+      </div>
+      <div class="time-box">
+        <strong id="seconds">00</strong>
+        <span>SECONDS</span>
+      </div>
+    </div>
+
+    <p class="kenya-time">KENYA TIME · EAST AFRICAN TIME</p>
+  </section>
+
+  <section class="surprise-card">
+    <div class="card-decoration">✦</div>
+    <h2>Your Personalised Surprise</h2>
+    <p>Enter your name to prepare your special New Year greeting.</p>
+
+    <input
+      type="text"
+      id="name"
+      placeholder="Enter your name here"
+      maxlength="30"
+      autocomplete="name"
+    >
+
+    <button id="surpriseButton" class="primary-button">
+      OPEN MY SURPRISE
+    </button>
+
+    <p id="lockMessage" class="lock-message" hidden>
+      🔒 Your surprise is still locked! Come back when the countdown reaches zero.
+    </p>
+
+    <div id="greeting" class="greeting" hidden></div>
+  </section>
+
+  <section class="sharing-card">
+    <h2>Share the Celebration!</h2>
+    <p>
+      Your name becomes the main heading of your personal page.
+      Preview it before sharing with friends!
+    </p>
+
+    <button id="previewButton" class="preview-button">
+      👁 PREVIEW MY PAGE
+    </button>
+
+    <input
+      id="shareLink"
+      type="text"
+      placeholder="Your personal link will appear here"
+      readonly
+    >
+
+    <div class="share-buttons">
+      <button id="whatsappButton" class="whatsapp-button">
+        SHARE ON WHATSAPP
+      </button>
+
+      <button id="copyButton" class="secondary-button">
+        COPY MY LINK
+      </button>
+    </div>
+
+    <p id="shareStatus" class="share-status"></p>
+  </section>
+
+  <button id="musicButton" class="music-button">
+    ♫ MUSIC: ON
+  </button>
+
+  <p id="musicStatus" class="music-status">
+    Celebration music
+  </p>
+
+  <footer>
+    <p>CREATED &amp; DEVELOPED BY <strong>OTY MKUU</strong></p>
+    <small>© 2026–2027 · MADE TO CELEBRATE NEW BEGINNINGS ✨</small>
+  </footer>
+
+</main>
+
+<!-- PERSONAL PAGE PREVIEW -->
+
+<section id="previewOverlay" class="preview-overlay" hidden>
+  <div class="preview-content">
+
+    <p class="preview-label">YOUR PERSONAL PAGE PREVIEW</p>
+
+    <h1 id="previewHeading">OTY MKUU 2027</h1>
+
+    <p id="previewSender" class="preview-sender">
+      A special New Year surprise is waiting for you!
+    </p>
+
+    <div class="preview-message">
+      <h2>HAPPY NEW YEAR!</h2>
+      <p>Your special 2027 celebration awaits.</p>
+
+      <p id="previewCountdown" class="preview-countdown">
+        Loading countdown...
+      </p>
+
+      <p id="previewLock">
+        🔒 Your surprise is still locked!
+      </p>
+    </div>
+
+    <p class="preview-footer">
+      CREATED &amp; DEVELOPED BY <strong>OTY MKUU</strong>
+    </p>
+
+    <button id="previewShare" class="primary-button">
+      SHARE MY PERSONAL PAGE
+    </button>
+
+    <button id="closePreview" class="secondary-button preview-back">
+      BACK TO EDIT
+    </button>
+
+  </div>
+</section>
+
+<!-- NEW YEAR CELEBRATION -->
+
+<section id="midnight" class="midnight-overlay" hidden>
+  <div class="midnight-content">
+
+    <p class="midnight-star">✦ ✨ ✦</p>
+    <p class="midnight-small">THE WAIT IS OVER</p>
+
+    <h1>HAPPY NEW YEAR<br><span>2027!</span></h1>
+
+    <p id="midnightGreeting" class="midnight-greeting"></p>
+
+    <button id="midnightClose" class="primary-button">
+      LET'S CELEBRATE!
+    </button>
+
+  </div>
+</section>
+
+</body>
+</html>
+
